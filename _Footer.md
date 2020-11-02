@@ -1,0 +1,3 @@
+[![JavaDocs](https://img.shields.io/badge/JavaDocs-latest-succes?logo=Java)](https://JavaDocs.Sprax2013.de/BetterChairs/)
+[![Discord](https://img.shields.io/discord/344982818863972352.svg?label=Get%20Support&logo=Discord&color=blue)](https://sprax.me/discord)
+[![Patreon](https://img.shields.io/badge/-Support%20me%20on%20Patreon-%23FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/sprax)
