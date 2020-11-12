@@ -42,7 +42,7 @@ For an demonstration, have a look at the
 3. If you've chosen `response_type=code`, you have to send it to *Token URI* from above with a **JSON body**
     |      Name       | Description | Required |
     | :-------------: | :---------: | :------: |
-    | `client:id`     | The *client_id* from [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps) | Yes |
+    | `client_id`     | The *client_id* from [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps) | Yes |
     | `client_secret` | The *client_secret* from [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps) | Yes |
     | `code`          | The code we've added as *GET query argument* when redirecting the user | Yes |
     | `redirect_uri`  | The same URI as in step 2 | Yes |
