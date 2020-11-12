@@ -5,9 +5,9 @@ For an demonstration, have a look at the
 
 
 # Using Mc-Auth (as a developer)
-**Authorize URI:** GET `https://mc-auth.com/oAuth2/authorize`
+**Authorize URI:** `GET https://mc-auth.com/oAuth2/authorize`
 
-**Token URI:** POST `https://mc-auth.com/oAuth2/token`
+**Token URI:** `POST https://mc-auth.com/oAuth2/token`
 
 ![Simplified Mc-Auth Sequence Diagram](https://mc-auth-com.github.io/Mc-Auth/images/oAuth2-chart.jpg)
 
@@ -31,8 +31,6 @@ For an demonstration, have a look at the
     | `state`         | An opaque value used by to maintain state between the requests. [It SHOULD be used to prevent cross-site request forgery](https://tools.ietf.org/html/rfc6749#section-10.12). | No |
 
     `redirect_uri` is added a `code` *GET query argument* when using `response_type=code`
-
-    `redirect_uri` is added 
 
     `response_type=code` is the recommended type for most applications.
 
