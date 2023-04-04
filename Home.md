@@ -22,13 +22,14 @@ For an demonstration, have a look at the
 
 1. You need to obtain your client credentials from [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps).
 2. Redirect your user to *Authorize URI* from above and provide the following information as [GET query arguments](https://en.wikipedia.org/wiki/Query_string)
-    |       Name      |             Description             | Required |
-    | :-------------: | :---------------------------------: | :------: |
-    | `client_id`     | Your client_id [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps) | Yes |
-    | `redirect_uri`  | What URI should Mc-Auth redirect the user back to? | Yes |
-    | `response_type` | The response_type according to OAuth 2.0 (Available: `code`, `token`)  | Yes |
-    | `scope`         | A space separated list of scopes (Available: `profile`) | No |
-    | `state`         | An opaque value used by to maintain state between the requests. [It SHOULD be used to prevent cross-site request forgery](https://tools.ietf.org/html/rfc6749#section-10.12). | No |
+    |        Name       |             Description             | Required |
+    | :---------------: | :---------------------------------: | :------: |
+    | `client_id`       | Your client_id [Mc-Auth.com/settings/apps](https://mc-auth.com/settings/apps) | Yes |
+    | `redirect_uri`    | What URI should Mc-Auth redirect the user back to? | Yes |
+    | `response_type`   | The response_type according to OAuth 2.0 (Available: `code`, `token`)  | Yes |
+    | `scope`           | A space separated list of scopes (Available: `profile`) | No |
+    | `state`           | An opaque value used by to maintain state between the requests. [It SHOULD be used to prevent cross-site request forgery](https://tools.ietf.org/html/rfc6749#section-10.12). | No |
+    | `mcauth.username` | The username of the given user that can be used for auto fill | No |
 
     `redirect_uri` is added a `code` *GET query argument* when using `response_type=code`
 
