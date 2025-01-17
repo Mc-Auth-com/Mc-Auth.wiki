@@ -1,7 +1,7 @@
 Mc-Auth uses the [OAuth 2.0 protocol](https://tools.ietf.org/html/rfc6749) for authentication and authorization.
 
 For an demonstration, have a look at the
-[Demo Page](https://mc-auth.com/demo) and [its code](https://github.com/Mc-Auth-com/Mc-Auth/blob/master/src/routes/demo.ts).
+[Demo Page](https://mc-auth.com/demo) and [its code](https://github.com/Mc-Auth-com/Mc-Auth/blob/master/src/Router/DemoRouter.ts).
 
 
 # Using Mc-Auth (as a developer)
